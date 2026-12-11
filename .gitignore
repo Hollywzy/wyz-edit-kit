@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+selftest_video.mp4
+selftest_report.txt
+clip_work/
+node_modules/

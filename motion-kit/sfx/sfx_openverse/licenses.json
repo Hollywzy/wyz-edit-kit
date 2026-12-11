@@ -1,0 +1,79 @@
+[
+ {
+  "name": "ui_pack",
+  "title": "Minimal UI pack \u00e2\u20ac\u201c pops clicks ticks.wav",
+  "creator": "DesignDean",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/DesignDean/sounds/538236",
+  "url": "https://cdn.freesound.org/previews/538/538236_3366726-hq.mp3",
+  "size": 415392
+ },
+ {
+  "name": "foil_pop",
+  "title": "sfx_bubble plastic foil pop-01.wav",
+  "creator": "bajko",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/bajko/sounds/387895",
+  "url": "https://cdn.freesound.org/previews/387/387895_2341984-hq.mp3",
+  "size": 1060848
+ },
+ {
+  "name": "coins",
+  "title": "Coins",
+  "creator": "brunoboselli",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/brunoboselli/sounds/341513",
+  "url": "https://cdn.freesound.org/previews/341/341513_300738-hq.mp3",
+  "size": 969463
+ },
+ {
+  "name": "coin",
+  "title": "Coin sound",
+  "creator": "Legnalegna55",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/Legnalegna55/sounds/545236",
+  "url": "https://cdn.freesound.org/previews/545/545236_10485775-hq.mp3",
+  "size": 1304321
+ },
+ {
+  "name": "whoosh",
+  "title": "Whoosh",
+  "creator": "Whiplaff",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/Whiplaff/sounds/262829",
+  "url": "https://cdn.freesound.org/previews/262/262829_3240081-hq.mp3",
+  "size": 916320
+ },
+ {
+  "name": "soft_impact",
+  "title": "soft impact.wav",
+  "creator": "lipalearning",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/lipalearning/sounds/427973",
+  "url": "https://cdn.freesound.org/previews/427/427973_4687265-hq.mp3",
+  "size": 791745
+ },
+ {
+  "name": "mouse_click",
+  "title": "Mouse clicks and scroll wheel",
+  "creator": "tgfcoder",
+  "license": "cc0",
+  "license_version": "1.0",
+  "source": "freesound",
+  "page": "https://freesound.org/people/tgfcoder/sounds/146877",
+  "url": "https://cdn.freesound.org/previews/146/146877_197046-hq.mp3",
+  "size": 736575
+ }
+]
